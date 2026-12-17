@@ -22,7 +22,8 @@ For fixed `ŷ` and each `d ∈ {2, …, D}`:
 
 - **Claim 03.** The θ-vectors whose first switch lands exactly at depth `d` are exactly `S_d`; the set whose first switch lands at some depth in `{2, …, D}` is the disjoint union `⋃_{d=2}^{D} S_d`.
 - Partition: `[0,10]^D` is the disjoint union of `S₁ = {θ : θ₁ ≤ x₁}`, the `S_d` (`d = 2, …, D`), and the no-switch cell `N = {θ : θ_j > x_j ∀ j}` (nonempty: `θ_j = 10`, since `x_j < 10` for every finite `j` with `ŷ ≤ 10`).
-- Each `S_d` is a product set with nonempty interior: `θ_j > x_j` is feasible (`x_j < 10`), and `θ_d ≤ x_d` is feasible (`x_d ≥ 0`).
+- Each `S_d` is a nonempty product set. It is full-dimensional when `x_d > 0`. For `all-zero`, `x_d = 0` forces `θ_d = 0`, so `S_d` is a singleton in that coordinate. Nonemptiness holds there too (the `θ_d = 0` witness is exactly the cell). Nothing in the code or the claim relies on interiority.
+- Module dependency: `claim-03-enumerate.py` imports `claim-02-enumerate.py` by filename from the same directory. Keep these filenames stable if the claims are ever renumbered.
 - The depth-1 cell `S₁` is excluded by the `d* ≥ 2` convention carried from claim 02 (claim 02 fixed the lower clause as `d* ≥ 2`, not `δ₁ > 0`).
 
 ## 4. Attainable depths (the structural consequence)
