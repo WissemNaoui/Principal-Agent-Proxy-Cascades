@@ -16,7 +16,7 @@ Status: draft on the terms confirmed by the user. Arithmetic consistency check, 
 ## 3. Consequences (proved by the closed form, checked in code)
 
 - x_d is not monotone in d: x_d − x_{d−1} = ½(ŷ_d − x_{d−1}).
-- Switch-by-D set: for θ > x₁ (so δ₁ > 0), a switch occurs by depth D iff θ ≤ M(ŷ) = max_{d≤D} x_d. The set is (x₁, M(ŷ)]. It is empty when M = x₁.
+- Switch-by-D set: for θ > x₁ (so no switch at depth 1, i.e. d* ≥ 2), a switch occurs by depth D iff θ ≤ M(ŷ) = max_{d≤D} x_d. The set is (x₁, M(ŷ)]. It is empty when M = x₁. The lower clause is stated as d* ≥ 2, not δ₁ > 0: with ŷ₁ = 0, x₁ = 0 and δ₁ = 0, so δ₁ > 0 cannot be carried over from claim 01.
 - Attainable first-switch depths are exactly the strict records of the trajectory: d with x_d > max_{1≤j<d} x_j. Each strict record is attained at θ = x_d. A non-record depth never appears as d*.
 
 ## 4. Quantifier (per-profile)
