@@ -39,7 +39,7 @@ Under section 4 the inversion is almost definitional. Any θ below the drift lim
 
 ## 7. Oracle
 
-Exact arithmetic on small chains (enumeration over depths {3, 5, 10} and the θ grid). Not yet run. The repository contains no Loop 2 artifact to compare against.
+Superseded by section 8–9: the enumeration was run per section 9 (the θ grid in section 8, depth bound D = 10). The repository contains no Loop 2 artifact to compare against.
 
 ## 8. Pins (confirmed by user; supersede sections 4 and 6 where they differ)
 
